@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**yashgowardhan57/yashgowardhan57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* 🔭 I’m currently working on scalable web applications and real-world software solutions
+* 🌱 I’m currently learning System Design and advanced Full-Stack Development
+* 👯 I’m looking to collaborate on open-source and innovative web projects
+* 💬 Ask me about React, Next.js, Node.js, Express.js, TypeScript, Firebase, and Full-Stack Development
+* 📫 How to reach me: yashgowardhan7@gmail.com
+* ⚡ Fun fact: I'm a problem solver who enjoys building products that make a difference
 
-Here are some ideas to get you started:
+### Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+React • Next.js • Node.js • Express.js • TypeScript • Firebase • JavaScript • Git • Tailwind CSS
+
+### Motto
+
+Building software that solves real-world problems.
